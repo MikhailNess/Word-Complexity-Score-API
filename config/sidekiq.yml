@@ -1,0 +1,21 @@
+---
+:concurrency: 5
+:timeout: 25
+
+# Set the Redis connection
+:queues:
+  - default
+  - mailers
+
+# Production settings
+production:
+  :concurrency: 10
+
+# Development settings
+development:
+  :concurrency: 5
+
+# Test settings
+test:
+  :concurrency: 5
+
